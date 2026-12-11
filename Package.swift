@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "XcodeGenBinary",
-            url: "https://github.com/swiftty/XcodeGenBinary/releases/download/2.49.0/XcodeGenBinary.artifactbundle.zip",
-            checksum: "1f9c828c61f78d92cc632f93c2c00e0d465ecd120a540aa20d578bc1e46a0121"
+            url: "https://github.com/swiftty/XcodeGenBinary/releases/download/2.49.1/XcodeGenBinary.artifactbundle.zip",
+            checksum: "40b60b5a06eeb3784de23393e5ace5bfc7b0b4db759689f1401d9a62853acbcb"
         ),
         .plugin(
             name: "XcodeGenPlugin",
